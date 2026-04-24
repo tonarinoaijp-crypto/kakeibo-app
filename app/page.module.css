@@ -1,0 +1,204 @@
+.main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+}
+
+/* サマリーカード */
+.summary {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.summaryItem {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.balanceItem {
+  border: 2px solid #e0e0e0;
+}
+
+.summaryLabel {
+  font-size: 12px;
+  color: #666;
+}
+
+.summaryAmount {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.income {
+  color: #1565c0;
+}
+
+.expense {
+  color: #c62828;
+}
+
+/* グラフ */
+.chartCard {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+/* 追加ボタン */
+.addButton {
+  display: inline-block;
+  background: #1565c0;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  transition: background 0.2s;
+}
+
+.addButton:hover {
+  background: #0d47a1;
+}
+
+/* フィルター */
+.filterRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filterLabel {
+  font-size: 14px;
+  color: #444;
+}
+
+.monthSelect {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 14px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+/* 空メッセージ */
+.empty {
+  color: #888;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* 一覧 */
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.listItem {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  border-left: 4px solid transparent;
+}
+
+.incomeItem {
+  border-left-color: #1565c0;
+}
+
+.expenseItem {
+  border-left-color: #c62828;
+}
+
+.recordLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recordDate {
+  font-size: 12px;
+  color: #888;
+}
+
+.recordCategory {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.recordMemo {
+  font-size: 13px;
+  color: #555;
+}
+
+.recordRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.recordAmount {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.incomeItem .recordAmount {
+  color: #1565c0;
+}
+
+.expenseItem .recordAmount {
+  color: #c62828;
+}
+
+.deleteButton {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #999;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.deleteButton:hover {
+  background: #fee2e2;
+  border-color: #c62828;
+  color: #c62828;
+}
+
+@media (max-width: 480px) {
+  .summary {
+    flex-direction: column;
+  }
+
+  .filterRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
